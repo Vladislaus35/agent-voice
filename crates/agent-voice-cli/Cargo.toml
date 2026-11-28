@@ -1,0 +1,16 @@
+[package]
+name = "agent-voice-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description.workspace = true
+
+[[bin]]
+name = "agent-voice"
+path = "src/main.rs"
+
+[dependencies]
+agent-voice-core = { path = "../agent-voice-core" }
+clap = { version = "4.5", features = ["derive"] }
+serde_json = "1.0"

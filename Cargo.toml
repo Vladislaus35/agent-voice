@@ -1,0 +1,15 @@
+[workspace]
+members = [
+    "crates/agent-voice-core",
+    "crates/agent-voice-cli",
+    "src-tauri",
+]
+resolver = "2"
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+authors = ["Vladislaus"]
+repository = "https://github.com/Vladislaus35/agent-voice"
+description = "Universal, local-first voice engine, MCP server, CLI, and desktop companion that lets AI coding agents speak."
